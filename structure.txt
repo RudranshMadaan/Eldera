@@ -1,0 +1,23 @@
+eldera/
+├─ README.md
+├─ requirements.txt
+├─ run_env.sh             # helper to create venv & install
+├─ agents/
+│  ├─ perception_agent.py
+│  ├─ classification_agent.py
+│  ├─ context_agent.py     # simple history-based
+│  ├─ decision_agent.py
+│  └─ action_agent.py
+├─ utils/
+│  ├─ pose_utils.py       # keypoint->feature helpers
+│  ├─ video_utils.py
+│  └─ logger.py
+├─ data/
+│  ├─ raw/                # your phone clips here
+│  └─ labels/             # csv of clip labels
+├─ notebooks/
+│  └─ train_pose_lstm.ipynb
+├─ demo/
+│  └─ local_test_harness.py
+└─ dashboard/              # optional: simple Flask app
+   └─ app.py
